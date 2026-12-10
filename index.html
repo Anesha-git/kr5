@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ShopProject — учебный интернет-магазин товаров для дома, учёбы и работы с доставкой по России.">
+  <meta name="keywords" content="интернет-магазин, товары для дома, товары для учёбы, термокружка, рюкзак, клавиатура, доставка">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Чумак Артём Евгеньевич">
+  <title>Учебный интернет-магазин</title>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Учебный интернет-магазин">
+  <meta property="og:description" content="ShopProject — учебный интернет-магазин товаров для дома, учёбы и работы с доставкой по России.">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:image" content="https://anesha-git.github.io/kr1-html-css-shop/images/preview.jpg">
+  <!-- Тема выставляется ДО отрисовки React, чтобы не мелькала светлая тема.
+       Ключ 'shop:theme' общий с ThemeContext. -->
+  <script>
+    (function () {
+      var theme = null;
+      try { theme = localStorage.getItem('shop:theme'); } catch (e) {}
+      if (theme !== 'dark' && theme !== 'light') {
+        theme = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      document.documentElement.setAttribute('data-theme', theme);
+    })();
+  </script>
+</head>
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+</html>
